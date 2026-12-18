@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Хобі — my world</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background-color: #f6f3ee;
+      color: #1f1d1a;
+      line-height: 1.6;
+      padding: 36px 16px;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: 0 auto;
+    }
+
+    h1 {
+      text-align: center;
+      font-size: clamp(2rem, 5vw, 2.8rem);
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      padding-bottom: 14px;
+      border-bottom: 2px solid #1f1d1a;
+      margin-bottom: 20px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 10px 22px;
+      background-color: transparent;
+      color: #1f1d1a;
+      border: 2px solid #1f1d1a;
+      text-decoration: none;
+      font-weight: 600;
+      border-radius: 6px;
+      margin-bottom: 24px;
+      transition: background-color 0.2s ease, color 0.2s ease;
+    }
+
+    .btn:hover {
+      background-color: #1f1d1a;
+      color: #fff;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: 1.15fr 1fr;
+      gap: 24px;
+      align-items: start;
+    }
+
+    .box {
+      background-color: #fff;
+      border: 1px solid #e5ddd2;
+      border-radius: 12px;
+      padding: 26px;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.04);
+    }
+
+    .box h2 {
+      font-size: 1.3rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      margin-bottom: 16px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid #e5ddd2;
+    }
+
+    .box p {
+      margin-bottom: 10px;
+      color: #3d3832;
+    }
+
+    .photos {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .photo {
+      background-color: #fff;
+      border: 1px solid #e5ddd2;
+      border-radius: 12px;
+      padding: 12px;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.04);
+    }
+
+    .photo.rounded {
+      border-radius: 32px;
+    }
+
+    .photo img {
+      width: 100%;
+      height: auto;
+      display: block;
+      border-radius: 8px;
+      object-fit: cover;
+    }
+
+    .photo.rounded img {
+      border-radius: 22px;
+    }
+
+    @media (max-width: 680px) {
+      .grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>ХОБІ</h1>
+
+    <a href="index.html" class="btn">← Назад</a>
+
+    <div class="grid">
+      <div class="box">
+        <h2>Про хобі</h2>
+        <p>Моє хобі — готувати різні вишукані та ексклюзивні страви.</p>
+        <p>Люблю експериментувати зі смаками, поєднувати цікаві інгредієнти та гарно подавати їжу.</p>
+      </div>
+
+      <div class="photos">
+        <div class="photo rounded">
+          <img src="dish1.jpg" alt="Фото страви 1">
+        </div>
+        <div class="photo">
+          <img src="dish2.jpg" alt="Фото страви 2">
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
